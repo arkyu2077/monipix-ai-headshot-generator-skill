@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "monipix-ai-headshot-generator": {
+      "serverUrl": "https://ai-headshot-generator.plugins.monipix.com/mcp"
+    }
+  }
+}

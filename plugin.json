@@ -1,0 +1,18 @@
+{
+  "name": "monipix-ai-headshot-generator",
+  "displayName": "Monipix AI Headshot Generator",
+  "version": "1.0.0",
+  "description": "Create 1\u20134 professional corporate, founder, business, or actor studio headshots from a reference portrait photo with Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/image-to-image",
+  "repository": "https://github.com/arkyu2077/monipix-ai-headshot-generator-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create 2 LinkedIn studio headshots from this portrait in a tailored blazer against a warm office backdrop",
+    "Generate a corporate executive headshot with softbox lighting and studio gray backdrop",
+    "Open Monipix AI Headshot Generator Studio to browse wardrobe, lighting, and backdrop presets"
+  ]
+}
