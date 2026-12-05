@@ -1,6 +1,6 @@
 {
   "name": "monipix-ai-headshot-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create 1\u20134 professional corporate, founder, business, or actor studio headshots from a reference portrait photo with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {

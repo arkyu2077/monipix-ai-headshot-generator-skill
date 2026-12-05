@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://ai-headshot-generator.plugins.monipi
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-ai-headshot-generator-skill
+gemini extensions install https://github.com/monipix/ai-headshot-generator-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-ai-headshot-generator-skill
+agy plugin install https://github.com/monipix/ai-headshot-generator-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)
